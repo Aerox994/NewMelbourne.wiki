@@ -1,4 +1,4 @@
-Welcome to the testxd wiki!
+Welcome to the party!
 
 ***
 __sdasadasdasdasdcas
